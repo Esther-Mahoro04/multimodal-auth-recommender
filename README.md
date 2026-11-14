@@ -113,4 +113,4 @@ Full system test (3,600 face and voice pairs):
 ## Links
 
 - Demo video: https://drive.google.com/drive/folders/19Sth8cEp_i72_jxDOdO1u_48f8ymn_gc?usp=sharing
-- Report: add link
+- Report: https://docs.google.com/document/d/1mTf_ALFRFD_z3cSxa_Ch8FMWekxfsbgnXbUW6kvxs_o/edit?usp=sharing
